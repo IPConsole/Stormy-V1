@@ -25,7 +25,7 @@ export const botConfig = {
       {
         name: "New Journey Begins!", // required by Discord API, not shown in the client
         state: "Growing!",     // this is what people actually see
-        type: 1,               // Custom
+        type: 4,               // Custom
       },
     ],
   },
